@@ -1,57 +1,24 @@
 # Quests Ruby
 
-
-Repositório criado para armazenar as atividades práticas desenvolvidas durante meus estudos de Ruby e Ruby on Rails.
-
+Repositório criado para armazenar as Quests desenvolvidas durante meus estudos de Ruby e Ruby on Rails.
 
 ## Estrutura do projeto
 
-
-```
+```text
 quests-ruby/
-├── quests/
-│   └── quest02.rb
-└── README.md
+├── README.md
+└── quests/
 ```
 
+As atividades serão organizadas na pasta `quests`, uma Quest por arquivo.
 
-## Quest 02
-
-
-Nesta atividade foi desenvolvido um programa em Ruby que:
-
-
-- Solicita dois números ao usuário;
-- Realiza as operações de:
- - Soma;
- - Subtração;
- - Multiplicação;
- - Divisão;
- - Módulo (%);
-- Verifica se o primeiro número informado é par ou ímpar.
-
-
-## Tecnologias utilizadas
-
+## Tecnologias
 
 - Ruby
 - Git
 - GitHub
 - Visual Studio Code
 
-
-## Como executar
-
-
-Entre na pasta do projeto e execute:
-
-
-```bash
-ruby quests/quest02.rb
-```
-
-
 ## Objetivo
 
-
-Este repositório faz parte da minha jornada de aprendizado em Ruby e Ruby on Rails, registrando a evolução por meio das Quests propostas durante os estudos.
+Praticar os conceitos fundamentais de Ruby e o fluxo de trabalho com Git e GitHub por meio de Quests.
